@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="위드크린">
+  <rect width="64" height="64" rx="14" fill="#0F4C81"/>
+  <path d="M9 32C18 18 40 14 55 21" fill="none" stroke="#5DB834" stroke-width="5.5" stroke-linecap="round"/>
+  <text x="31" y="48" text-anchor="middle" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="29" fill="#FFFFFF">W</text>
+  <path d="M51 9l2.2 4.6 4.8 2.2-4.8 2.2L51 22.6l-2.2-4.6-4.8-2.2 4.8-2.2z" fill="#9BE564"/>
+</svg>
